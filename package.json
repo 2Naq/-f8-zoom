@@ -11,8 +11,13 @@
         "format": "prettier --write '**/*.{js,jsx,ts,tsx,css,html}'"
     },
     "dependencies": {
+        "@types/prop-types": "^15.7.15",
+        "classnames": "^2.5.1",
+        "clsx": "^2.1.1",
+        "prop-types": "^15.8.1",
         "react": "^19.1.1",
-        "react-dom": "^19.1.1"
+        "react-dom": "^19.1.1",
+        "tailwind-merge": "^3.3.1"
     },
     "devDependencies": {
         "@eslint/js": "^9.33.0",
@@ -24,6 +29,7 @@
         "eslint-plugin-react-refresh": "^0.4.20",
         "globals": "^16.3.0",
         "prettier": "^3.6.2",
+        "sass-embedded": "^1.91.0",
         "vite": "^7.1.2"
     }
 }
