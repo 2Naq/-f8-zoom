@@ -1,10 +1,11 @@
-import "./App.css";
+import AppRoutes from "@/Routes";
+import { BrowserRouter } from "react-router";
 
 function App() {
     return (
-        <>
-            <h1> hello</h1>
-        </>
+        <BrowserRouter>
+            <AppRoutes></AppRoutes>
+        </BrowserRouter>
     );
 }
 
