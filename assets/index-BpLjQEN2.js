@@ -1,1 +1,0 @@
-import{j as e}from"./index-R3hovcRm.js";import"./index-B07BncvL.js";function s(){return e.jsx(e.Fragment,{children:e.jsx("div",{className:"m-auto flex h-[calc(100vh-56px)] max-w-2xl items-center justify-center p-4",children:e.jsx("h1",{className:"text-xl font-bold",children:"Chào Thầy đến với bài tập của em 🚀"})})})}export{s as default};
