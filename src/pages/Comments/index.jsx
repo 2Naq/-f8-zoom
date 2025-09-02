@@ -1,4 +1,5 @@
 import { SupperManLoading } from "@/components/loading";
+import SpanLoading from "@/components/loading/spanLoading";
 import { Heart, MessageCircle } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
@@ -74,7 +75,9 @@ function Comments() {
 
             {/* List comments */}
             {loading ? (
-                <SupperManLoading />
+                <div className="block space-x-1">
+                    <SpanLoading /> <p>Đang tải dữ liệu...</p>{" "}
+                </div>
             ) : (
                 <ul className="mt-10 space-y-4">
                     {comments.map((cmt) => (

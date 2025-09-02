@@ -1,3 +1,4 @@
+import Button from "@/components/button/index";
 import { useState } from "react";
 
 function Counter() {
@@ -15,21 +16,23 @@ function Counter() {
             </div>
 
             <div className="mt-4 flex flex-row gap-2">
-                <button
-                    className="rounded-lg border border-[#263043] bg-gray-600 px-3 py-2.5 text-white hover:bg-gray-600/70"
+                <Button
+                    rounded="clclx"
+                    color="secondary"
+                    // className="rounded-lg border border-[#263043] bg-gray-600 px-3 py-2.5 text-white hover:bg-gray-600/70"
                     onClick={() => setCount((count) => count - 1)}>
                     Giảm (-1)
-                </button>
-                <button
-                    className="rounded-lg border border-[#263043] bg-gray-600 px-3 py-2.5 text-white hover:bg-gray-600/70"
+                </Button>
+                <Button
+                    color="secondary"
                     onClick={() => setCount(0)}>
                     Reset (0)
-                </button>
-                <button
-                    className="rounded-lg border border-[#263043] bg-gray-600 px-3 py-2.5 text-white hover:bg-gray-600/70"
+                </Button>
+                <Button
+                    color="secondary"
                     onClick={() => setCount((count) => count + 1)}>
                     Tăng (+1)
-                </button>
+                </Button>
             </div>
         </div>
     );
