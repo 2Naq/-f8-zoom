@@ -43,6 +43,12 @@ const routerConfig = [
         name: "Todo",
         path: "/todo",
         component: React.lazy(() => import("@/pages/Todo"))
+    },
+    {
+        key: v4(),
+        name: "Comp",
+        path: "/comp",
+        component: React.lazy(() => import("@/pages/compView"))
     }
 ];
 

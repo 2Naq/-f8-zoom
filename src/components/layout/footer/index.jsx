@@ -4,7 +4,7 @@ export const AppFooter = memo(() => {
     return (
         <div className="w-full bg-[#0e1217]/95 shadow backdrop-blur supports-[backdrop-filter]:bg-[#0e1217]/60">
             <div className="mx-4 flex h-14 items-center justify-center md:mx-6">
-                <p className="text-muted-foreground text-left text-xs leading-loose md:text-sm">
+                <div className="text-muted-foreground text-left text-xs leading-loose md:text-sm">
                     Remember: <span className="font-bold">Hoang Sa</span> and{" "}
                     <span className="font-bold">Truong Sa</span> belong to{" "}
                     <div className="inline-flex items-center gap-1">
@@ -26,7 +26,7 @@ export const AppFooter = memo(() => {
                             />
                         </svg>
                     </div>
-                </p>
+                </div>
             </div>
         </div>
     );

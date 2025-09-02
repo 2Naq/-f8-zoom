@@ -5,7 +5,7 @@ const cx = _UseCx(styles);
 const SupperManLoading = ({ className }) => {
     return (
         <>
-            <div className={cn(cx("warper"), className)}>
+            <div className={cn("flex h-svh flex-col items-center justify-center", className)}>
                 <div className="mb-[calc(100svh-45%)]">
                     <svg
                         xmlns="http://www.w3.org/2000/svg"

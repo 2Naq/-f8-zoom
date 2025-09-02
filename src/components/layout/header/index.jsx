@@ -2,6 +2,8 @@ import routerConfig from "@/Routes/routesConfig";
 import { NavLink } from "react-router";
 import style from "./header.module.css";
 
+const excludeRoutes = ["Home", "Comp"];
+
 const Header = () => {
     return (
         <header
@@ -21,7 +23,7 @@ const Header = () => {
             </a>
             <ul className="flex flex-1 list-none flex-row justify-center gap-6 text-sm font-medium">
                 {routerConfig.map((nav) => {
-                    if (nav?.name === "Home") return null;
+                    if (excludeRoutes.includes(nav?.name)) return null;
                     return (
                         <li key={nav.name}>
                             <NavLink
