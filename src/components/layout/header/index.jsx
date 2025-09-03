@@ -12,7 +12,7 @@ const Header = () => {
             }>
             {/* Logo */}
             <a
-                href="/"
+                href={routerConfig[0]?.path}
                 className={"flex items-center gap-2 text-lg no-underline"}>
                 <img
                     src="https://fullstack.edu.vn/assets/f8-icon-lV2rGpF0.png"

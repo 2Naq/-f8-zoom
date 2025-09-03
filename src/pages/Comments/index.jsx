@@ -75,8 +75,8 @@ function Comments() {
 
             {/* List comments */}
             {loading ? (
-                <div className="block space-x-1">
-                    <SpanLoading /> <p>Đang tải dữ liệu...</p>{" "}
+                <div className="flex items-center">
+                    <SpanLoading /> <p>Đang tải dữ liệu...</p>
                 </div>
             ) : (
                 <ul className="mt-10 space-y-4">
